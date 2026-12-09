@@ -107,6 +107,10 @@ export default function App() {
               </article>
             ))}
           </div>
+          <div className="member">
+            <img src="team/mark.jpg" alt={secretary} />
+            <p><b>{secretary}</b><span>Company Secretary · company records, filings and administration</span></p>
+          </div>
           <p className="note-assoc">Depending on the size and needs of each assignment, Dr Kintu brings in associate consultants and specialists from his professional network.</p>
         </div>
       </section>
@@ -128,7 +132,7 @@ export default function App() {
       <footer className="foot">
         <div className="wrap">
           <span><Heron size={20} /> {company.legal}</span>
-          <span>Registered in Uganda · Reg. No. {company.regNo} · Company Secretary: {secretary}</span>
+          <span>Registered in Uganda · Reg. No. {company.regNo}</span>
         </div>
       </footer>
     </>
