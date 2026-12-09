@@ -107,10 +107,16 @@ export default function App() {
               </article>
             ))}
           </div>
-          <div className="member">
+          <article className="member">
             <img src="team/mark.jpg" alt={secretary} />
-            <p><b>{secretary}</b><span>Company Secretary · company records, filings and administration</span></p>
-          </div>
+            <div>
+              <h3>{secretary}</h3>
+              <p className="role">Company Secretary</p>
+              <p>Handled the company's set-up, including URA tax registration, statutory documents and bank account preparation. Keeps the company records, drafts resolutions and handles filings and correspondence.</p>
+              <p className="skills">Also: research and data analysis (NVivo, SPSS) · fieldwork and transcription · report editing · website development</p>
+              <a href="https://marktyson.vercel.app" target="_blank" rel="noreferrer">Profile →</a>
+            </div>
+          </article>
         </div>
       </section>
 
