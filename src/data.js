@@ -61,6 +61,8 @@ export const expertise = [
   { title: "Climate Governance & Food Security", desc: "Institutional analysis of climate governance and food security policy, built on doctoral fieldwork in Eastern Uganda." },
 ];
 
+export const secretary = "Mark Tyson Wambette";
+
 export const team = [
   {
     name: "Dr James Kintu",
@@ -72,25 +74,6 @@ export const team = [
       "He founded the Prime Minister's Delivery Unit, oversaw World Bank, IFAD and EU-funded national programmes, chaired the EAC Finance and Administration Committee and served as Secretary to the National Budget Committee. He is a certified mediator and lectures at Uganda Management Institute.",
     ],
     link: "https://jamebskintu.vercel.app",
-  },
-  {
-    name: "Mark Tyson Wambette",
-    role: "Company Secretary",
-    photo: "team/mark.jpg",
-    creds: "Research & data analysis · Company administration",
-    bio: [
-      "Mark runs the company's administration: registration, statutory records, resolutions, filings and correspondence.",
-      "He also supports assignments with research and data analysis, and has worked as research and personal assistant to Dr Kintu.",
-    ],
-    link: "https://marktyson.vercel.app",
-  },
-];
-
-export const associates = [
-  {
-    name: "Dr Tom Alfred Wanyakala",
-    desc: "PhD in Public Policy (University of Birmingham); lecturer in Public Policy at Uganda Management Institute.",
-    link: "https://tomalfredw.vercel.app",
   },
 ];
 

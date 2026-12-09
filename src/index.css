@@ -54,12 +54,8 @@ h3 { font-size: 1.4rem; }
 .exp { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 40px; margin-top: 30px; }
 .exp-item { padding: 22px 0; border-top: 1px solid #d5dcda; }
 .exp-item h3 { color: var(--teal); font-size: 1.3rem; }
+.note-assoc { margin-top: 28px; color: var(--muted); max-width: 760px; }
 .exp-item p { margin: 0; font-size: .94rem; color: var(--muted); }
-.assoc { margin-top: 36px; padding-top: 24px; border-top: 1px solid #d5dcda; }
-.assoc h3 { font-size: 1.3rem; margin-bottom: 4px; }
-.assoc .note { margin: 0 0 10px; }
-.assoc p { color: var(--muted); font-size: .92rem; margin: 0 0 6px; }
-.assoc b { color: var(--ink); }
 
 .record { list-style: none; padding: 0; margin: 30px 0 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0 48px; }
 .record li { display: flex; gap: 20px; padding: 18px 0; border-bottom: 1px solid #e3e6e3; }

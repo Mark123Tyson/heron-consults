@@ -1,4 +1,4 @@
-import { company, stats, services, expertise, team, associates, record } from "./data";
+import { company, stats, services, expertise, team, secretary, record } from "./data";
 
 const Heron = ({ size = 40 }) => (
   <svg width={size} height={size} viewBox="0 0 64 64" aria-hidden="true">
@@ -91,8 +91,8 @@ export default function App() {
 
       <section id="team" className="block alt">
         <div className="wrap">
-          <p className="eyebrow">Our people</p>
-          <h2>Team</h2>
+          <p className="eyebrow">Leadership</p>
+          <h2>Lead Consultant</h2>
           <div className="team">
             {team.map((t) => (
               <article key={t.name} className="person">
@@ -107,13 +107,7 @@ export default function App() {
               </article>
             ))}
           </div>
-          <div className="assoc">
-            <h3>Associate consultants</h3>
-            <p className="note">For larger assignments we bring in experienced associates.</p>
-            {associates.map((a) => (
-              <p key={a.name}><b>{a.name}</b>: {a.desc} <a href={a.link} target="_blank" rel="noreferrer">Profile →</a></p>
-            ))}
-          </div>
+          <p className="note-assoc">Depending on the size and needs of each assignment, Dr Kintu brings in associate consultants and specialists from his professional network.</p>
         </div>
       </section>
 
@@ -134,7 +128,7 @@ export default function App() {
       <footer className="foot">
         <div className="wrap">
           <span><Heron size={20} /> {company.legal}</span>
-          <span>Registered in Uganda · Reg. No. {company.regNo}</span>
+          <span>Registered in Uganda · Reg. No. {company.regNo} · Company Secretary: {secretary}</span>
         </div>
       </footer>
     </>
