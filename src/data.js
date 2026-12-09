@@ -4,16 +4,15 @@ export const company = {
   regNo: "80043229867588",
   tagline: "Governance, public policy, institutional reform and development consultancy",
   intro:
-    "We help governments, development partners and institutions turn policy into delivery. Our consultants have spent decades inside Uganda's public service, running budgets, reforms and national programmes, and pair that with doctoral-level research and teaching.",
+    "We help governments, development partners and institutions turn policy into delivery. The firm is led by Dr James Kintu, who spent more than twenty years inside Uganda's public service running budgets, reforms and national programmes, and who pairs that experience with doctoral-level research and teaching.",
   address: "Mawotto, Nantabulirwa Ward, Goma Division, Mukono Municipality",
   box: "P.O. Box 154555, Mukono, Uganda",
-  phone: "+256 772 611 055",
   email: "jamesbkintu@gmail.com",
 };
 
 export const stats = [
   { num: "20+", label: "years in Uganda's central government" },
-  { num: "2", label: "PhD-qualified consultants" },
+  { num: "7", label: "government ministries and offices served" },
   { num: "135+", label: "local governments served through national programmes" },
   { num: "35", label: "diplomatic missions administered" },
 ];
@@ -44,8 +43,8 @@ export const services = [
     desc: "National and sector M&E frameworks, indicator banks, reporting tools and delivery-unit dashboards for ministerial accountability.",
   },
   {
-    title: "Corporate Governance & Leadership",
-    desc: "Board governance advisory, leadership development and coaching for public bodies, schools and organisations.",
+    title: "Leadership Coaching & Development",
+    desc: "Leadership coaching and development for public officials, young professionals and community leaders, using certified Personal Leadership Effectiveness methods.",
   },
   {
     title: "Community Development & Mediation",
@@ -53,27 +52,13 @@ export const services = [
   },
 ];
 
-export const joint = [
-  {
-    title: "Public Policy & Governance",
-    james: "Senior Private Secretary to the Prime Minister; founded Uganda's PM Delivery Unit.",
-    tom: "PhD in Public Policy; policy design, analysis and governance reform across central and local government.",
-  },
-  {
-    title: "Public Sector Reform & Service Delivery",
-    james: "Performance contracts, results-based appraisal and institutional restructuring across six ministries.",
-    tom: "Authored policy papers for Uganda's telecom restructuring and privatisation; monograph on public sector service delivery.",
-  },
-  {
-    title: "Leadership & Management Training",
-    james: "Executive trainer at Uganda Management Institute; certified PLE Trainer-Coach.",
-    tom: "Lecturer in Public Policy at Uganda Management Institute; trains leaders from pension-scheme boards to headteachers.",
-  },
-  {
-    title: "Research, Supervision & Evaluation",
-    james: "PhD in Global Governance & Human Security (UMass Boston); qualitative governance research.",
-    tom: "PhD supervisor and examiner; published researcher in public management and governance.",
-  },
+export const expertise = [
+  { title: "Public Administration & Civil Service Reform", desc: "Structure reviews, staff establishment design, results-based appraisal, institutional restructuring and Cabinet-level secretariat management." },
+  { title: "Public Financial Management", desc: "Budget planning and execution, performance-based grants and fiscal transfers, and compliance with World Bank, IFAD and EU fiduciary rules." },
+  { title: "Decentralisation & Local Government", desc: "Intergovernmental fiscal relations, local revenue, capacity assessment and accountability frameworks at district and municipal level." },
+  { title: "Performance Management & Delivery", desc: "Delivery unit design, priority tracking, sector results frameworks, performance contracting and change management." },
+  { title: "Regional Integration", desc: "East African Community policy frameworks, regional governance analysis and coordination of cross-border programmes." },
+  { title: "Climate Governance & Food Security", desc: "Institutional analysis of climate governance and food security policy, built on doctoral fieldwork in Eastern Uganda." },
 ];
 
 export const team = [
@@ -89,29 +74,31 @@ export const team = [
     link: "https://jamebskintu.vercel.app",
   },
   {
-    name: "Dr Tom Alfred Wanyakala",
-    role: "Associate Consultant",
-    photo: "team/tom.jpg",
-    creds: "PhD Public Policy (University of Birmingham) · MA Public Administration & Management",
+    name: "Mark Tyson Wambette",
+    role: "Company Secretary",
+    photo: "team/mark.jpg",
+    creds: "Research & data analysis · Company administration",
     bio: [
-      "Tom brings 40 years of experience in public policy, governance and leadership. He lectures in Public Policy at Uganda Management Institute, where he has also consulted, supervised and examined at master's and PhD level.",
-      "He coordinated policy work during Uganda's telecom privatisation, served as an ex-officio board member of Uganda Telecom, Uganda Post and the National Frequency Registration Board, and has advised on governance for the Parliamentary Pension Scheme.",
+      "Mark runs the company's administration: registration, statutory records, resolutions, filings and correspondence.",
+      "He also supports assignments with research and data analysis, and has worked as research and personal assistant to Dr Kintu.",
     ],
-    link: "https://tomalfredw.vercel.app",
+    link: "https://marktyson.vercel.app",
   },
 ];
 
-export const secretary = {
-  name: "Mark Tyson Wambette",
-  role: "Company Secretary",
-  desc: "Company records, filings and correspondence.",
-};
+export const associates = [
+  {
+    name: "Dr Tom Alfred Wanyakala",
+    desc: "PhD in Public Policy (University of Birmingham); lecturer in Public Policy at Uganda Management Institute.",
+    link: "https://tomalfredw.vercel.app",
+  },
+];
 
 export const record = [
   { year: "2013", text: "Founded Uganda's Prime Minister's Delivery Unit, tracking Cabinet priorities across 20 ministries." },
   { year: "2016–20", text: "Governed MATIP II, PRELNOR and USMID to World Bank, IFAD and EU fiduciary standards across 135+ local governments." },
   { year: "2016–18", text: "Ran finance and administration for the Ministry of Foreign Affairs and 35 missions, with unqualified audit opinions." },
   { year: "2012–13", text: "Chaired the East African Community Finance and Administration Committee." },
-  { year: "1991–2002", text: "Policy coordination for the restructuring and privatisation of Uganda's telecom sector." },
+  { year: "2009–12", text: "Secretary to the National Budget Committee, supporting budget preparation and public finance reforms." },
   { year: "Ongoing", text: "Executive training for senior public officials at Uganda Management Institute." },
 ];

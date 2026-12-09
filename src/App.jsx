@@ -1,4 +1,4 @@
-import { company, stats, services, joint, team, secretary, record } from "./data";
+import { company, stats, services, expertise, team, associates, record } from "./data";
 
 const Heron = ({ size = 40 }) => (
   <svg width={size} height={size} viewBox="0 0 64 64" aria-hidden="true">
@@ -13,7 +13,7 @@ const Heron = ({ size = 40 }) => (
 export default function App() {
   return (
     <>
-      <div className="draft">Draft for review by James and Tom: wording and photos to be confirmed</div>
+      <div className="draft">Draft for review: wording and photos to be confirmed</div>
 
       <header className="nav">
         <a href="#top" className="brand"><Heron size={34} /><span>Heron Consults</span></a>
@@ -64,15 +64,13 @@ export default function App() {
 
       <section id="expertise" className="block alt">
         <div className="wrap">
-          <p className="eyebrow">Joint expertise</p>
-          <h2>Two senior consultants, one team</h2>
-          <p className="sub">Where James's and Tom's experience overlaps, we can take on larger assignments together and staff them with two senior experts.</p>
-          <div className="joint">
-            {joint.map((j) => (
-              <div key={j.title} className="joint-row">
-                <h3>{j.title}</h3>
-                <p><b>James</b>{j.james}</p>
-                <p><b>Tom</b>{j.tom}</p>
+          <p className="eyebrow">Expertise</p>
+          <h2>Where we add most value</h2>
+          <div className="exp">
+            {expertise.map((e) => (
+              <div key={e.title} className="exp-item">
+                <h3>{e.title}</h3>
+                <p>{e.desc}</p>
               </div>
             ))}
           </div>
@@ -82,7 +80,7 @@ export default function App() {
       <section className="block">
         <div className="wrap">
           <p className="eyebrow">Experience</p>
-          <h2>Our consultants' track record</h2>
+          <h2>Track record of our lead consultant</h2>
           <ul className="record">
             {record.map((r) => (
               <li key={r.text}><span>{r.year}</span><p>{r.text}</p></li>
@@ -109,7 +107,13 @@ export default function App() {
               </article>
             ))}
           </div>
-          <p className="sec"><b>{secretary.name}</b>, {secretary.role}. {secretary.desc}</p>
+          <div className="assoc">
+            <h3>Associate consultants</h3>
+            <p className="note">For larger assignments we bring in experienced associates.</p>
+            {associates.map((a) => (
+              <p key={a.name}><b>{a.name}</b>: {a.desc} <a href={a.link} target="_blank" rel="noreferrer">Profile →</a></p>
+            ))}
+          </div>
         </div>
       </section>
 
@@ -122,7 +126,6 @@ export default function App() {
           </div>
           <dl>
             <dt>Email</dt><dd><a href={`mailto:${company.email}`}>{company.email}</a></dd>
-            <dt>Phone</dt><dd><a href={`tel:${company.phone.replace(/\s/g, "")}`}>{company.phone}</a></dd>
             <dt>Office</dt><dd>{company.address}<br />{company.box}</dd>
           </dl>
         </div>
