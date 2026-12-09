@@ -111,7 +111,6 @@ export default function App() {
             <img src="team/mark.jpg" alt={secretary} />
             <p><b>{secretary}</b><span>Company Secretary · company records, filings and administration</span></p>
           </div>
-          <p className="note-assoc">Depending on the size and needs of each assignment, Dr Kintu brings in associate consultants and specialists from his professional network.</p>
         </div>
       </section>
 
