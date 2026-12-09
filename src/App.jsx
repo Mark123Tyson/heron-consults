@@ -93,28 +93,34 @@ export default function App() {
         <div className="wrap">
           <p className="eyebrow">Leadership</p>
           <h2>Lead Consultant</h2>
-          <div className="team">
-            {team.map((t) => (
-              <article key={t.name} className="person">
-                <img src={t.photo} alt={t.name} />
-                <div>
-                  <h3>{t.name}</h3>
-                  <p className="role">{t.role}</p>
-                  <p className="creds">{t.creds}</p>
+          {team.map((t) => (
+            <article key={t.name} className="profile lead-profile">
+              <header>
+                <h3>{t.name}</h3>
+                <p className="role">{t.role}</p>
+                <p className="creds">{t.creds}</p>
+              </header>
+              <div className="profile-body">
+                <figure><img src={t.photo} alt={t.name} /><figcaption>{t.name}</figcaption></figure>
+                <div className="cols">
                   {t.bio.map((b) => <p key={b.slice(0, 20)}>{b}</p>)}
                   <a href={t.link} target="_blank" rel="noreferrer">Full profile →</a>
                 </div>
-              </article>
-            ))}
-          </div>
-          <article className="member">
-            <img src="team/mark.jpg" alt={secretary} />
-            <div>
+              </div>
+            </article>
+          ))}
+          <article className="profile minor-profile">
+            <header>
               <h3>{secretary}</h3>
               <p className="role">Company Secretary</p>
-              <p>Responsible for the company's statutory compliance: maintaining the company registers and records, preparing minutes and resolutions, filing statutory returns, and managing official correspondence.</p>
-              <p>Mark is a research assistant with skills in research and data analysis (NVivo, SPSS), fieldwork and transcription, and report editing. He is also a website developer.</p>
-              <a href="https://marktyson.vercel.app" target="_blank" rel="noreferrer">Profile →</a>
+            </header>
+            <div className="profile-body">
+              <figure><img src="team/mark.jpg" alt={secretary} /></figure>
+              <div className="cols">
+                <p>Responsible for the company's statutory compliance: maintaining the company registers and records, preparing minutes and resolutions, filing statutory returns, and managing official correspondence.</p>
+                <p>Mark is a research assistant with skills in research and data analysis (NVivo, SPSS), fieldwork and transcription, and report editing. He is also a website developer.</p>
+                <a href="https://marktyson.vercel.app" target="_blank" rel="noreferrer">Profile →</a>
+              </div>
             </div>
           </article>
         </div>
