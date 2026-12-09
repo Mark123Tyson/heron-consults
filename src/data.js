@@ -80,7 +80,7 @@ export const team = [
   {
     name: "Dr James Kintu",
     role: "Director & Lead Consultant",
-    photo: "/team/james.jpg",
+    photo: "team/james.jpg",
     creds: "PhD Global Governance & Human Security · MBA (First Class) · MA Public Administration",
     bio: [
       "James is a governance practitioner and development policy consultant with over twenty years at Undersecretary level across Uganda's central government, including the Office of the Prime Minister and the Ministries of Foreign Affairs, Local Government, Finance, East African Community Affairs, Gender and Works.",
@@ -91,7 +91,7 @@ export const team = [
   {
     name: "Dr Tom Alfred Wanyakala",
     role: "Associate Consultant",
-    photo: "/team/tom.jpg",
+    photo: "team/tom.jpg",
     creds: "PhD Public Policy (University of Birmingham) · MA Public Administration & Management",
     bio: [
       "Tom brings 40 years of experience in public policy, governance and leadership. He lectures in Public Policy at Uganda Management Institute, where he has also consulted, supervised and examined at master's and PhD level.",
