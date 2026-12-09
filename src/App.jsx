@@ -37,7 +37,7 @@ export default function App() {
               <a className="btn ghost" href="#services">Our services</a>
             </div>
           </div>
-          <div className="hero-mark"><Heron size={260} /></div>
+          <div className="hero-mark"><Heron size={110} /></div>
         </div>
         <div className="wrap stats">
           {stats.map((s) => (
