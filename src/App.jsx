@@ -112,7 +112,7 @@ export default function App() {
             <div>
               <h3>{secretary}</h3>
               <p className="role">Company Secretary</p>
-              <p>Handled the company's set-up, including URA tax registration, statutory documents and bank account preparation. Keeps the company records, drafts resolutions and handles filings and correspondence.</p>
+              <p>Responsible for the company's statutory compliance: maintaining the company registers and records, preparing minutes and resolutions, filing statutory returns, and managing official correspondence.</p>
               <p className="skills">Also: research and data analysis (NVivo, SPSS) · fieldwork and transcription · report editing · website development</p>
               <a href="https://marktyson.vercel.app" target="_blank" rel="noreferrer">Profile →</a>
             </div>
