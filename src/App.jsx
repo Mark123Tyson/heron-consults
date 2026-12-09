@@ -111,9 +111,8 @@ export default function App() {
             <img src="team/mark.jpg" alt={secretary} />
             <div>
               <h3>{secretary}</h3>
-              <p className="role">Company Secretary</p>
-              <p>Responsible for the company's statutory compliance: maintaining the company registers and records, preparing minutes and resolutions, filing statutory returns, and managing official correspondence.</p>
-              <p className="skills">Also: research and data analysis (NVivo, SPSS) · fieldwork and transcription · report editing · website development</p>
+              <p className="role">Company Secretary · Research Assistant</p>
+              <p>Supports the company's assignments as a research assistant: research and data analysis (NVivo, SPSS), fieldwork and transcription, and report editing. He also keeps the company's records, filings and correspondence, and maintains its website.</p>
               <a href="https://marktyson.vercel.app" target="_blank" rel="noreferrer">Profile →</a>
             </div>
           </article>
