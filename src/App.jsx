@@ -133,7 +133,7 @@ export default function App() {
                 <p className="role">{t.role}</p>
                 <p className="creds divider">{t.creds}</p>
                 {t.bio.map((b) => <p key={b.slice(0, 20)}>{b}</p>)}
-                <a href={t.link} target="_blank" rel="noreferrer">Full profile →</a>
+                <a href={t.link} target="_blank" rel="noreferrer">View full profile →</a>
               </div>
             </article>
           ))}
@@ -144,7 +144,7 @@ export default function App() {
               <p className="role divider">Company Secretary</p>
               <p>Responsible for the company's statutory compliance: maintaining the company registers and records, preparing minutes and resolutions, filing statutory returns, and managing official correspondence.</p>
               <p>Mark is a research assistant with skills in research and data analysis (NVivo, SPSS), fieldwork and transcription, and report editing. He is also a website developer.</p>
-              <a href="https://marktyson.vercel.app" target="_blank" rel="noreferrer">Profile →</a>
+              <a href="https://marktyson.vercel.app" target="_blank" rel="noreferrer">View profile →</a>
             </div>
           </article>
         </div>
