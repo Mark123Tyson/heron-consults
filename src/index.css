@@ -22,9 +22,9 @@ h1 { font-size: clamp(2.4rem, 5vw, 3.8rem); }
 h2 { font-size: clamp(2rem, 3.5vw, 2.7rem); }
 h3 { font-size: 1.4rem; }
 .wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
-.eyebrow { text-transform: uppercase; letter-spacing: .16em; font-size: .82rem; font-weight: 600; color: var(--gold); margin: 0 0 .8em; }
+.eyebrow { text-transform: uppercase; letter-spacing: .16em; font-size: .9rem; font-weight: 600; color: var(--gold); margin: 0 0 .8em; }
 
-.draft { background: #4b505a; color: #fff; text-align: center; font-size: .9rem; padding: 6px 12px; }
+.draft { background: #4b505a; color: #fff; text-align: center; font-size: .98rem; padding: 6px 12px; }
 .nav { position: sticky; top: 0; z-index: 5; display: flex; justify-content: space-between; align-items: center; padding: 14px 32px; background: rgba(251,250,246,.95); border-bottom: 1px solid #e3e6e3; backdrop-filter: blur(6px); }
 .brand { display: flex; align-items: center; gap: 10px; color: var(--teal); text-decoration: none; font-family: var(--serif); font-size: 1.5rem; font-weight: 700; }
 .nav nav a { margin-left: 26px; color: var(--ink); text-decoration: none; font-size: 1rem; }
@@ -53,7 +53,7 @@ h3 { font-size: 1.4rem; }
 .stats { display: grid; grid-template-columns: repeat(4, 1fr); margin-top: 70px; border-top: 1px solid rgba(255,255,255,.15); }
 .stats div { padding: 28px 16px 34px; text-align: center; }
 .stats strong { display: block; font-family: var(--serif); font-size: 2.6rem; color: #fff; line-height: 1; }
-.stats span { font-size: .98rem; color: #b9bfcc; }
+.stats span { font-size: 1.02rem; color: #b9bfcc; }
 
 .block { padding: 90px 0; }
 .block:not(.contact) h2::after { content: ""; display: block; width: 64px; height: 3px; background: var(--gold); margin-top: 16px; }
@@ -78,7 +78,7 @@ h3 { font-size: 1.4rem; }
 .profile-text { padding: 36px 44px; max-width: 760px; }
 .profile h3 { font-size: 2rem; margin: 0; }
 .profile .role { color: var(--gold); font-weight: 600; font-size: 1.05rem; margin: 6px 0 0; text-align: left; }
-.profile .creds { color: var(--teal2); font-size: .98rem; margin: 6px 0 0; text-align: left; }
+.profile .creds { color: var(--teal2); font-size: 1.02rem; margin: 6px 0 0; text-align: left; }
 .profile .divider { padding-bottom: 18px; margin-bottom: 20px; border-bottom: 1px solid #e3e1dc; position: relative; }
 .profile .divider::after { content: ""; position: absolute; left: 0; bottom: -1px; width: 56px; height: 2px; background: var(--gold); }
 .profile p { font-size: 1.05rem; line-height: 1.7; color: #33424a; margin: 0 0 1em; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
@@ -119,10 +119,10 @@ h3 { font-size: 1.4rem; }
 .contact .eyebrow { color: var(--stone); }
 .contact-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 60px; }
 .contact dl { margin: 0; display: grid; grid-template-columns: 90px 1fr; gap: 14px 18px; align-content: center; }
-.contact dt { color: var(--stone); text-transform: uppercase; font-size: .85rem; letter-spacing: .12em; padding-top: 3px; }
+.contact dt { color: var(--stone); text-transform: uppercase; font-size: .92rem; letter-spacing: .12em; padding-top: 3px; }
 .contact dd { margin: 0; }
 .contact a { color: #fff; }
-.foot { background: #0d1525; color: #b9bfcc; font-size: .92rem; padding: 22px 0; }
+.foot { background: #0d1525; color: #b9bfcc; font-size: 1rem; padding: 22px 0; }
 .foot .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
 .foot span { display: flex; align-items: center; gap: 8px; }
 
@@ -164,7 +164,7 @@ h3 { font-size: 1.4rem; }
   .profile .photo img { position: static; width: 100%; height: auto; aspect-ratio: 4 / 5; }
 }
 
-.foot .credit { margin-top: 14px; padding-top: 12px; border-top: 1px solid rgba(255,255,255,.08); justify-content: center; font-size: .85rem; color: #8f97a6; }
+.foot .credit { margin-top: 14px; padding-top: 12px; border-top: 1px solid rgba(255,255,255,.08); justify-content: center; font-size: .92rem; color: #8f97a6; }
 .foot .credit a { color: var(--stone); text-decoration: none; border-bottom: 1px solid rgba(207,196,176,.4); }
 .foot .credit a:hover { color: #fff; }
 
