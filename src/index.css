@@ -97,6 +97,8 @@ h3 { font-size: 1.4rem; }
   .profile .divider::after { left: 50%; transform: translateX(-50%); }
   .profile-text > a { display: block; text-align: center; }
 }
+.heron-eye { fill: var(--gold); }
+.hero .heron-eye { fill: #a8324a; }
 .exp-item p { margin: 0; font-size: 1rem; color: var(--muted); }
 
 .record { list-style: none; padding: 0; margin: 30px 0 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0 48px; }
