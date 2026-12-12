@@ -105,7 +105,7 @@ export default function App() {
           <h2>Lead Consultant</h2>
           {team.map((t) => (
             <article key={t.name} className="profile lead-profile">
-              <img src={t.photo} alt={t.name} />
+              <div className="photo"><img src={t.photo} alt={t.name} /></div>
               <div className="profile-text">
                 <h3>{t.name}</h3>
                 <p className="role">{t.role}</p>
@@ -116,7 +116,7 @@ export default function App() {
             </article>
           ))}
           <article className="profile minor-profile">
-            <img src="team/mark.jpg" alt={secretary} />
+            <div className="photo"><img src="team/mark.jpg" alt={secretary} /></div>
             <div className="profile-text">
               <h3>{secretary}</h3>
               <p className="role divider">Company Secretary</p>
