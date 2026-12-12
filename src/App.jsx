@@ -149,7 +149,7 @@ export default function App() {
           <span>Registered in Uganda · Reg. No. {company.regNo}</span>
         </div>
         <div className="wrap credit">
-          <span>Website by <a href="https://marktyson.vercel.app" target="_blank" rel="noreferrer">Mark Tyson Wambette</a></span>
+          <span>Website by <a href="https://marktyson.vercel.app" target="_blank" rel="noreferrer">Mark Tyson</a></span>
         </div>
       </footer>
     </>
