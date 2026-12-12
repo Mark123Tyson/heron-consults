@@ -170,3 +170,44 @@ h3 { font-size: 1.4rem; }
 
 /* numbered section labels, shared with Dr Kintu's site */
 .eyebrow-num { font-family: var(--serif); font-size: 1.1rem; letter-spacing: .04em; }
+
+/* ── theme toggle ── */
+.nav nav { display: flex; align-items: center; }
+.theme-toggle { margin-left: 22px; width: 40px; height: 40px; display: inline-flex; align-items: center; justify-content: center;
+  border-radius: 50%; border: 1px solid #d9d3c8; background: transparent; color: var(--teal); cursor: pointer; transition: background .2s, color .2s; }
+.theme-toggle:hover { background: rgba(110,31,47,.08); color: var(--gold); }
+@media (max-width: 600px) { .nav nav { display: flex !important; } .nav nav a { display: none; } .theme-toggle { margin-left: 0; } }
+
+/* ── dark mode: same navy, wine and ivory, turned down for night reading ── */
+[data-theme="dark"] {
+  color-scheme: dark;
+  --ink: #e7e2d8;
+  --muted: #b3b9c5;
+  --teal2: #b9c5de;
+  --gold: #d0798c;
+  --paper: #0e1524;
+  --mist: #121b2e;
+}
+[data-theme="dark"] body { background: var(--paper); }
+[data-theme="dark"] h1, [data-theme="dark"] h2, [data-theme="dark"] h3 { color: #f1ece2; }
+[data-theme="dark"] .nav { background: rgba(14,21,36,.92); border-bottom-color: #233049; }
+[data-theme="dark"] .brand { color: #f1ece2; }
+[data-theme="dark"] .theme-toggle { border-color: #34415c; color: #f1ece2; }
+[data-theme="dark"] .theme-toggle:hover { background: rgba(208,121,140,.12); color: var(--gold); }
+[data-theme="dark"] .draft { background: #2a3044; }
+[data-theme="dark"] .hero { background: radial-gradient(ellipse 70% 55% at 50% 22%, #22324f 0%, rgba(34,50,79,0) 70%), linear-gradient(170deg, #141f36 0%, #0a1120 100%); }
+[data-theme="dark"] .card,
+[data-theme="dark"] .profile { background: #172137; border-color: #26324b; }
+[data-theme="dark"] .card { border-top-color: var(--gold); }
+[data-theme="dark"] .exp-item { border-top-color: #2a3650; }
+[data-theme="dark"] .exp-item h3 { color: #f1ece2; }
+[data-theme="dark"] .record li { border-bottom-color: #26324b; }
+[data-theme="dark"] .profile p { color: #cfd3db; }
+[data-theme="dark"] .profile .divider { border-bottom-color: #2a3650; }
+[data-theme="dark"] .profile img { box-shadow: 0 0 0 6px #172137, 0 0 0 7px #3a4662, 0 18px 30px -18px rgba(0,0,0,.6); }
+[data-theme="dark"] .contact { background: #0b1220; }
+[data-theme="dark"] .foot { background: #080d18; }
+[data-theme="dark"] a { color: #c3cde3; }
+[data-theme="dark"] .contact a, [data-theme="dark"] .hero a { color: #fff; }
+[data-theme="dark"] .hero .btn:not(.ghost) { color: #16223a; }
+[data-theme="dark"] .profile .role { color: var(--gold); }
