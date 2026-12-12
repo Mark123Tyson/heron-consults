@@ -42,6 +42,10 @@ h3 { font-size: 1.4rem; }
 .hero p, .hero h1 { hyphens: manual; -webkit-hyphens: manual; }
 .hero p { max-width: 720px; margin-left: auto; margin-right: auto; text-align: center; }
 .hero h1 { max-width: 900px; }
+.hero .hero-name { font-size: clamp(3rem, 8vw, 5.6rem); font-weight: 600; letter-spacing: .01em; line-height: 1; margin: 0 auto .18em; }
+.hero .hero-eyebrow { margin-bottom: 1.6em; }
+.hero .hero-tagline { font-family: var(--serif); font-size: clamp(1.6rem, 3.2vw, 2.3rem); font-style: italic; line-height: 1.25; color: var(--ivory-ink); margin: 0 auto .5em; max-width: 760px; }
+.hero .lead { font-size: 1.35rem; }
 .hero-mark { color: var(--ivory-ink); display: flex; justify-content: center; order: -1; margin-bottom: 18px; }
 .cta { margin-top: 28px; display: flex; gap: 14px; flex-wrap: wrap; justify-content: center; }
 .btn { background: var(--ivory-ink); color: var(--teal); padding: 12px 22px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 1rem; border: 1px solid var(--ivory-ink); border-bottom: 3px solid var(--gold); }

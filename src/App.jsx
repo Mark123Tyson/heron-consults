@@ -38,8 +38,9 @@ export default function App() {
         <Ripples />
         <div className="wrap hero-grid">
           <div>
-            <p className="eyebrow hero-eyebrow">{company.legal}</p>
-            <h1>Policy that reaches the people it was written for.</h1>
+            <h1 className="hero-name">Heron Consults</h1>
+            <p className="eyebrow hero-eyebrow">Company Limited</p>
+            <p className="hero-tagline">Policy that reaches the people it was written for.</p>
             <p className="lead">{company.tagline}.</p>
             <p>{company.intro}</p>
             <div className="cta">
