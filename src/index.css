@@ -143,3 +143,11 @@ h3 { font-size: 1.4rem; }
 @media (min-width: 761px) and (max-width: 900px) {
   .profile img { height: calc(100% - 60px); }
 }
+/* medium screens: wider photo column */
+@media (min-width: 761px) and (max-width: 900px) {
+  .profile, .minor-profile { grid-template-columns: 290px minmax(0, 1fr); }
+  .profile img { width: calc(100% - 48px); margin: 30px 0 30px 30px; }
+}
+@media (min-width: 901px) and (max-width: 1100px) {
+  .profile, .minor-profile { grid-template-columns: 330px minmax(0, 1fr); }
+}
