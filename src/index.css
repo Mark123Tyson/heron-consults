@@ -81,6 +81,10 @@ h3 { font-size: 1.4rem; }
 .profile a { font-weight: 600; }
 .minor-profile { grid-template-columns: 300px minmax(0, 1fr); }
 .minor-profile h3 { font-size: 1.6rem; }
+@media (min-width: 761px) {
+  .lead-profile { align-items: stretch; }
+  .lead-profile img { height: calc(100% - 72px); aspect-ratio: auto; min-height: 320px; object-position: center 15%; }
+}
 .minor-profile .profile-text { padding: 28px 36px; }
 @media (max-width: 900px) {
   .profile, .minor-profile { grid-template-columns: 230px minmax(0, 1fr); }
@@ -130,4 +134,12 @@ h3 { font-size: 1.4rem; }
   .hero { padding-top: 56px; }
   .cards, .exp { grid-template-columns: 1fr; }
         .block { padding: 64px 0; }
+}
+/* side-by-side layouts: arch grows to the full height of the text */
+@media (min-width: 761px) {
+  .profile { align-items: stretch; }
+  .profile img { aspect-ratio: auto; height: calc(100% - 72px); min-height: 300px; align-self: start; }
+}
+@media (min-width: 761px) and (max-width: 900px) {
+  .profile img { height: calc(100% - 60px); }
 }
