@@ -10,6 +10,14 @@ const Heron = ({ size = 40 }) => (
   </svg>
 );
 
+const Ripples = () => (
+  <svg className="ripples" viewBox="0 0 1600 760" preserveAspectRatio="xMidYMin slice" aria-hidden="true">
+    {[90, 170, 260, 360, 470, 590, 720, 860].map((r, i) => (
+      <ellipse key={r} cx="800" cy="190" rx={r} ry={r * 0.24} fill="none" stroke="currentColor" strokeWidth="1" opacity={0.3 - i * 0.032} />
+    ))}
+  </svg>
+);
+
 export default function App() {
   return (
     <>
@@ -26,9 +34,10 @@ export default function App() {
       </header>
 
       <section id="top" className="hero">
+        <Ripples />
         <div className="wrap hero-grid">
           <div>
-            <p className="eyebrow">{company.legal}</p>
+            <p className="eyebrow hero-eyebrow">{company.legal}</p>
             <h1>Policy that reaches the people it was written for.</h1>
             <p className="lead">{company.tagline}.</p>
             <p>{company.intro}</p>
