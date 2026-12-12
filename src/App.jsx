@@ -59,7 +59,7 @@ export default function App() {
 
       <section id="services" className="block">
         <div className="wrap">
-          <p className="eyebrow">What we do</p>
+          <p className="eyebrow"><span className="eyebrow-num">01</span> — What we do</p>
           <h2>Consultancy services</h2>
           <div className="cards">
             {services.map((s, i) => (
@@ -75,7 +75,7 @@ export default function App() {
 
       <section id="expertise" className="block alt">
         <div className="wrap">
-          <p className="eyebrow">Expertise</p>
+          <p className="eyebrow"><span className="eyebrow-num">02</span> — Expertise</p>
           <h2>Where we add most value</h2>
           <div className="exp">
             {expertise.map((e) => (
@@ -90,7 +90,7 @@ export default function App() {
 
       <section className="block">
         <div className="wrap">
-          <p className="eyebrow">Experience</p>
+          <p className="eyebrow"><span className="eyebrow-num">03</span> — Experience</p>
           <h2>Track record of our lead consultant</h2>
           <ul className="record">
             {record.map((r) => (
@@ -102,7 +102,7 @@ export default function App() {
 
       <section id="team" className="block alt">
         <div className="wrap">
-          <p className="eyebrow">Leadership</p>
+          <p className="eyebrow"><span className="eyebrow-num">04</span> — Leadership</p>
           <h2>Lead Consultant</h2>
           {team.map((t) => (
             <article key={t.name} className="profile lead-profile">
@@ -132,7 +132,7 @@ export default function App() {
       <section id="contact" className="block contact">
         <div className="wrap contact-grid">
           <div>
-            <p className="eyebrow">Contact</p>
+            <p className="eyebrow"><span className="eyebrow-num">05</span> — Contact</p>
             <h2>Talk to us about your next assignment</h2>
             <p>We work with government ministries, local governments, development partners, NGOs and academic institutions across Uganda, East Africa and beyond.</p>
           </div>
